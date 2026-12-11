@@ -36,6 +36,10 @@ public abstract class Config {
     protected void initialize(boolean byConfigManager) {
     }
 
+    /** This implementation has no property change events to observe. */
+    protected void addCallback(String property, Runnable callback) {
+    }
+
     /**
      * Called by mods after construction. A no-op here, matching the point where
      * OneConfig would normally register the config.

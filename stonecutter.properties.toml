@@ -1,6 +1,6 @@
 mod.name = "Fake OneConfig"
 mod.id = "oneconfigv1"
-mod.version = "1.7.1"
+mod.version = "1.11.2"
 mod.group = "org.oneconfig"
 
 deps.fabric_loader = "0.19.5"
@@ -36,4 +36,8 @@ deps.fabric_api = "0.157.0+26.2"
 
 ["26.3"]
 deps.fabric_api = "0.160.3+26.3"
+deps.fabric_loader = "0.20.1"
+
+["26.4"]
+deps.fabric_api = "0.169.2+26.4"
 deps.fabric_loader = "0.20.1"
